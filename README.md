@@ -4,7 +4,6 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.35%2B-red?logo=streamlit)](https://streamlit.io)
 [![snap7](https://img.shields.io/badge/python--snap7-1.3%2B-orange)](https://python-snap7.readthedocs.io)
 [![Pandas](https://img.shields.io/badge/Pandas-2.0%2B-green?logo=pandas)](https://pandas.pydata.org)
-[![Indústria 4.0](https://img.shields.io/badge/Indústria-4.0-blueviolet)](https://www.industry40.com)
 
 > **Projeto de portfólio** demonstrando integração **IT/OT** em ambiente de Indústria 4.0.  
 > Dashboard SCADA em tempo real com comunicação industrial via protocolo **S7Comm** para CLPs Siemens.
