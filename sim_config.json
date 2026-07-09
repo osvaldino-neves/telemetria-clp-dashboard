@@ -1,0 +1,14 @@
+{
+  "vel_nominal": 900.0,
+  "vel_ruido": 0.0,
+  "temp_inicial": 63.0,
+  "temp_limite_pico": 79.0,
+  "cor_nominal": 15.0,
+  "cor_ruido": 0.0,
+  "cor_pico": 50.0,
+  "prob_falha": 0.05,
+  "tempo_parada": 5,
+  "forcar_trip_disjuntor": false,
+  "forcar_emergencia": false,
+  "forcar_superaquecimento": false
+}

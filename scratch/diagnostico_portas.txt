@@ -1,0 +1,15 @@
+=== DIAGNÓSTICO DE REDE E PORTAS ===
+
+--- Portas Ativas (filtrando por 102 e 1102) ---
+  TCP    127.0.0.1:61743        127.0.0.1:1102         TIME_WAIT       0
+  TCP    [::1]:8502             [::1]:61189            TIME_WAIT       0
+  TCP    [::1]:8502             [::1]:62209            TIME_WAIT       0
+
+--- Processos Python Rodando ---
+
+Nome da imagem            Identifi Nome da sessÆo       SessÆo# Uso de mem¢r
+========================= ======== ================ =========== ============
+python.exe                   32164 Console                    1     14.088 K
+
+
+Fim do diagnóstico.

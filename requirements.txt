@@ -1,0 +1,23 @@
+# Telemetria CLP Dashboard - Dependências
+# =========================================
+# Sistema Supervisório SCADA/HMI em tempo real
+# Comunicação industrial com CLP Siemens via S7Comm
+
+# Interface Web (Dashboard SCADA)
+streamlit>=1.35.0
+
+# Comunicação Industrial - Protocolo S7Comm (Siemens)
+python-snap7>=1.3
+
+# Engenharia de Dados
+pandas>=2.0.0
+
+# Bibliotecas padrão do Python (já incluídas - listadas para documentação)
+# - math      : Cálculos trigonométricos na simulação
+# - random    : Geração de dados simulados realistas
+# - time      : Controle do loop de atualização
+# - logging   : Rastreabilidade industrial
+# - typing    : Tipagem estática
+# - dataclasses: Estrutura de dados PLCData
+# - collections.deque: Buffer circular para histórico
+# - datetime  : Timestamp das leituras
